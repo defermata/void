@@ -1,3 +1,5 @@
+# ~/.config/ghostty/config
+
 window-decoration = true
 gtk-titlebar = false
 theme = catppuccin-frappe
@@ -8,3 +10,7 @@ font-size = 14
 window-padding-x = 10
 window-padding-y = 10
 background-opacity = 0.95
+background-blur = true
+cursor-style-blink = false
+font-feature = +calt
+font-feature = +liga
